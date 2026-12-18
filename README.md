@@ -1,0 +1,2 @@
+# TALICO
+simple coffeeshop menu
