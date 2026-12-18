@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>TALICo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="preload"
+      href="/fonts/BodoniModa_72pt-ExtraBold.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin
+    />
+    <style>
+      #page-loader {
+        position: fixed;
+        inset: 0;
+        z-index: 99999;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+        background: #fafaf8;
+        opacity: 1;
+        transition: opacity 0.8s ease-in;
+      }
+
+      html.font-ready .loader-logo {
+        opacity: 1;
+      }
+
+      #page-loader.fade-out {
+        opacity: 0;
+        pointer-events: none;
+      }
+    </style>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body class="bg-background antialiased font-bodoni">
+    <div id="page-loader">
+      <span class="loader-logo text-5xl">TALICo</span>
+      <span class="loader-logo text-md text-center"
+        >Everything starts <br />
+        from a dream</span
+      >
+    </div>
+    <section
+      class="menu bg-background flex flex-col sm:flex-row mx-auto items-center justify-center md:overflow-x-hidden overflow-y-hidden h-dvh w-[90%] sm:w-[80%] pt-3 text-text font-bodoni text-[4rem] md:text-[8rem] lg:text-[10rem] xl:text-[12rem]"
+    >
+      <div
+        class="talico-letters flex flex-1 flex-col sm:flex-row w-full h-full justify-center min-w-0 min-h-0 transition-transform duration-1000 ease-in-out"
+      >
+        <div
+          class="flex flex-row sm:flex-col basis-1/6 min-w-0 min-h-0 items-center justify-center"
+        >
+          <span class="talico-letter lg:leading-34" data-menu="coffee">T</span>
+          <span class="sm:w-1 sm:h-[70%] h-1 w-full bg-text"></span>
+          <button
+            class="circle size-15 flex items-center justify-center shrink-0 rounded-full bg-black"
+          >
+            <img
+              class="menu-icon h-12 w-12 pl-1"
+              src="/icons/coffees.png"
+              alt="coffee"
+            />
+          </button>
+        </div>
+        <div
+          class="submenu hidden flex-1 min-h-0 flex-col items-stretch gap-4 text-lg transition-opacity duration-500 opacity-0 pb-6"
+        >
+          <h2 class="submenu-title text-center text-xl font-peydaBold"></h2>
+          <ul
+            class="submenu-list flex flex-1 min-h-0 flex-col justify-evenly"
+          ></ul>
+          <button
+            class="menu-button self-end flex items-center justify-center size-10 shrink-0 rounded-full bg-black"
+          >
+            <svg
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.8"
+              stroke="white"
+              class="size-6"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div
+        class="talico-letters flex flex-1 flex-col w-full h-full justify-center sm:flex-row min-w-0 min-h-0 transition-transform duration-1000 ease-in-out"
+      >
+        <div
+          class="flex flex-row sm:flex-col basis-1/6 min-w-0 min-h-0 items-center justify-center"
+        >
+          <span class="talico-letter lg:leading-34" data-menu="coffeeColdBar"
+            >A</span
+          >
+          <span class="sm:w-1 sm:h-[70%] h-1 w-full bg-text"></span>
+          <button
+            class="circle size-15 flex items-center justify-center shrink-0 rounded-full bg-black"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="#ffffff"
+              stroke-width="1"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              vector-effect="non-scaling-stroke"
+              class="w-14 h-14"
+            >
+              <line x1="14" y1="2" x2="10" y2="6" />
+
+              <path d="M6 6h12l-1 14a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2L6 6z" />
+
+              <line x1="7.2" y1="10" x2="16.8" y2="10" />
+
+              <rect x="9" y="12" width="2.5" height="2.5" rx="0.5" />
+
+              <rect x="13" y="14.5" width="2.5" height="2.5" rx="0.5" />
+            </svg>
+          </button>
+        </div>
+        <div
+          class="submenu hidden flex-1 min-h-0 flex-col items-stretch gap-4 text-lg transition-opacity duration-500 opacity-0 pb-6"
+        >
+          <h2 class="submenu-title text-center text-xl font-peydaBold"></h2>
+          <ul
+            class="submenu-list flex flex-1 min-h-0 flex-col justify-evenly"
+          ></ul>
+          <button
+            class="menu-button self-end flex items-center justify-center size-10 shrink-0 rounded-full bg-black"
+          >
+            <svg
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.8"
+              stroke="white"
+              class="size-6"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div
+        class="talico-letters flex flex-1 flex-col w-full h-full justify-center sm:flex-row min-w-0 min-h-0 transition-transform duration-1000 ease-in-out"
+      >
+        <div
+          class="flex flex-row sm:flex-col basis-1/6 min-w-0 min-h-0 items-center justify-center"
+        >
+          <span class="talico-letter lg:leading-34" data-menu="milkShakes"
+            >L</span
+          >
+          <span class="sm:w-1 sm:h-[70%] h-1 w-full bg-text"></span>
+          <button
+            class="circle size-15 flex items-center justify-center shrink-0 rounded-full bg-black"
+          >
+            <img
+              src="/icons/milkshakes.png"
+              class="w-12 h-12"
+              alt="milkshake"
+            />
+          </button>
+        </div>
+        <div
+          class="submenu hidden flex-1 min-h-0 flex-col items-stretch gap-4 text-lg transition-opacity duration-500 opacity-0 pb-6"
+        >
+          <h2 class="submenu-title text-center text-xl font-peydaBold"></h2>
+          <ul
+            class="submenu-list flex flex-1 min-h-0 flex-col justify-evenly"
+          ></ul>
+          <button
+            class="menu-button self-end flex items-center justify-center size-10 shrink-0 rounded-full bg-black"
+          >
+            <svg
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.8"
+              stroke="white"
+              class="size-6"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div
+        class="talico-letters flex flex-1 flex-col w-full h-full justify-center sm:flex-row min-w-0 min-h-0 transition-transform duration-1000 ease-in-out"
+      >
+        <div
+          class="flex flex-row sm:flex-col basis-1/6 shrink-0 min-w-0 min-h-0 items-center justify-center"
+        >
+          <span
+            class="talico-letter ml-2 sm:ml-0 lg:leading-34"
+            data-menu="hotBar"
+            >I</span
+          >
+          <span class="sm:w-1 sm:h-[70%] h-1 w-full bg-text"></span>
+          <button
+            class="circle size-15 flex items-center justify-center shrink-0 rounded-full bg-black"
+          >
+            <img src="/icons/tea.png" class="w-10 h-10 pl-1" alt="tea" />
+          </button>
+        </div>
+        <div
+          class="submenu hidden flex-1 min-h-0 flex-col items-stretch gap-4 text-lg transition-opacity duration-500 opacity-0 pb-6"
+        >
+          <h2 class="submenu-title text-center text-xl font-peydaBold"></h2>
+          <ul
+            class="submenu-list flex flex-1 min-h-0 flex-col justify-evenly"
+          ></ul>
+          <button
+            class="menu-button self-end flex items-center justify-center size-10 shrink-0 rounded-full bg-black"
+          >
+            <svg
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.8"
+              stroke="white"
+              class="size-6"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div
+        class="talico-letters flex flex-1 flex-col w-full h-full justify-center sm:flex-row min-w-0 min-h-0 transition-transform duration-1000 ease-in-out"
+      >
+        <div
+          class="flex flex-row sm:flex-col basis-1/6 shrink-0 min-w-0 min-h-0 items-center justify-center"
+        >
+          <span class="talico-letter sm:ml-0 lg:leading-34" data-menu="coldBar"
+            >C</span
+          >
+          <span class="sm:w-1 sm:h-[70%] h-1 w-full bg-text"></span>
+          <button
+            class="circle size-15 flex items-center justify-center shrink-0 rounded-full bg-black"
+          >
+            <img src="/icons/smoothie.png" class="w-12 h-12" alt="smoothie" />
+          </button>
+        </div>
+        <div
+          class="submenu hidden flex-1 min-h-0 flex-col items-stretch gap-4 text-lg transition-opacity duration-500 opacity-0 pb-6"
+        >
+          <h2 class="submenu-title text-center text-xl font-peydaBold"></h2>
+          <ul
+            class="submenu-list flex flex-1 min-h-0 flex-col justify-evenly"
+          ></ul>
+          <button
+            class="menu-button self-end flex items-center justify-center size-10 shrink-0 rounded-full bg-black"
+          >
+            <svg
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.8"
+              stroke="white"
+              class="size-6"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div
+        class="talico-letters flex flex-1 flex-col w-full h-full justify-center sm:flex-row min-w-0 min-h-0 transition-transform duration-1000 ease-in-out"
+      >
+        <div
+          class="flex flex-row sm:flex-col basis-1/6 shrink-0 min-w-0 min-h-0 items-center justify-center"
+        >
+          <span
+            class="talico-letter sm:ml-0 lg:leading-36"
+            data-menu="breakfast"
+            >o</span
+          >
+          <span
+            class="sm:w-1 sm:h-[70%] h-1 mt-2.5 sm:mt-0 w-full bg-text"
+          ></span>
+          <button
+            class="circle size-15 flex items-center justify-center shrink-0 rounded-full bg-black"
+          >
+            <img src="/icons/breakfast.png" class="w-12 h-12" alt="breakfast" />
+          </button>
+        </div>
+        <div
+          class="submenu hidden flex-1 min-h-0 flex-col items-stretch gap-4 text-lg transition-opacity duration-500 opacity-0 pb-6"
+        >
+          <h2 class="submenu-title text-center text-xl font-peydaBold"></h2>
+          <ul
+            class="submenu-list flex flex-1 min-h-0 flex-col justify-evenly"
+          ></ul>
+          <button
+            class="menu-button self-end flex items-center justify-center size-10 shrink-0 rounded-full bg-black"
+          >
+            <svg
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.8"
+              stroke="white"
+              class="size-6"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

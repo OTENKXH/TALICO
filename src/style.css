@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #fafaf8;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f5f5f3;
+
+  --color-text: #171717;
+  --color-text-secondary: #525252;
+  --color-text-muted: #737373;
+
+  --color-border: #e5e5e5;
+
+  --color-black: #0a0a0a;
+  --color-white: #ffffff;
+
+  --font-bodoni: "Bodoni", serif;
+  --font-peyda: "Peyda";
+  --font-peydaBold: "PeydaBold";
+}
+
+@font-face {
+  font-family: "Bodoni";
+  src: url("/fonts/BodoniModa_72pt-ExtraBold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: bold;
+}
+@font-face {
+  font-family: "Peyda";
+  src: url("/fonts/Peyda-Medium.ttf") format("truetype");
+  font-weight: 400;
+  font-style: medium;
+}
+@font-face {
+  font-family: "PeydaBold";
+  src: url("/fonts/Peyda-Bold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: bold;
+}
